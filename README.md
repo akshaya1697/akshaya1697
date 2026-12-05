@@ -1,14 +1,13 @@
-# Hi there, I'm Akshaya 👋
+Hi there, I'm Akshaya Poojary👋
 
-💻 Linux Administrator with 6+ years of experience  
-📌 Skills: Linux, WHM/cPanel, Plesk, WordPress, MySQL, G Suite, SSL, Apache, Nginx  
-📄 [Download My Resume](https://github.com/user-attachments/files/20562221/Resume.pdf)
+💻 Senior Technical Support Engineer | 8+ Years of Experience
+
+📌 Skills: Linux, Windows Server, AlmaLinux, Ubuntu, cPanel/WHM, Plesk, DirectAdmin, WordPress, MySQL, Apache, Nginx, IIS, DNS, DHCP, SSL, Bash, Python, Docker.
+
+🛠️ Experience: Server Administration, Web Hosting, Server Migration, Troubleshooting, Networking, Email Administration and Technical Support.
+
+📄 [Download My Resume](https://github.com/akshaya1697/akshaya1697/blob/main/Akshaya-Support.pdf)
 
 🔗 Connect with me on [LinkedIn](https://www.linkedin.com/in/akshaya-poojary-57ba0814a/)
 
-🚀 Looking for new opportunities in Linux/DevOps/Cloud Support roles!
-
-<!---
-akshaya1697/akshaya1697 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+🚀 Looking for new opportunities in Linux System Administration, Windows Server Administration, Technical Support and Cloud/DevOps.
