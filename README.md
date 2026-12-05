@@ -4,7 +4,7 @@
 📌 Skills: Linux, WHM/cPanel, Plesk, WordPress, MySQL, G Suite, SSL, Apache, Nginx  
 📄 [Download My Resume](https://github.com/user-attachments/files/20562221/Resume.pdf)
 
-🔗 Connect with me on [LinkedIn](https://www.linkedin.com/in/akshaya-57ba0814a/)
+🔗 Connect with me on [LinkedIn](https://www.linkedin.com/in/akshaya-poojary-57ba0814a/)
 
 🚀 Looking for new opportunities in Linux/DevOps/Cloud Support roles!
 
